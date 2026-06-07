@@ -1,0 +1,65 @@
+
+/* today */
+
+.btnToday{
+  position: fixed;
+  right: 2rem;
+  top: 2rem;
+}
+.btnToday button{
+  width: 10rem;
+  height: 2.5rem;
+  font-size: 0.85rem;
+  color: #fff;
+  background: var(--button-bg);
+  background: linear-gradient(45deg, var(--button-bg) 0%, var(--button-bg-dark) 100%);
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+.btnRandomArea{
+  flex: 1;
+  padding-top: 3rem;
+  height: 6rem;
+}
+
+.btnRandom{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 3rem;
+  height: 2.6rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--button-bg2);
+  background: linear-gradient(445deg, var(--button-bg2) 0%, var(--button-bg2-dark) 60%);
+  border-radius: 1.5rem;
+  border-radius: 1.5rem;
+  cursor: pointer;
+}
+
+.btnIndexArea{
+  padding-top: 2rem;
+}
+
+.btnIndex{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 3rem;
+  height: 2.6rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--button-bg2);
+  background: linear-gradient(445deg, var(--button-bg2) 0%, var(--button-bg2-dark) 60%);
+  border-radius: 1.5rem;
+  cursor: pointer;
+}
+
+
+button:hover{
+  opacity: 0.8;
+}

@@ -1,0 +1,94 @@
+.randomWrap{
+  width: 100%;
+}
+
+.randomBox{
+  display: flex;
+  gap: 1rem;
+}
+
+
+.randomLoadingWrap{
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.randomLoading{
+  width: 120px;
+  height: 120px;
+  background-image: url('/images/img_loading.png');
+  background-repeat: no-repeat;
+  background-size: 1200px 120px;
+  animation: loadingBg 5s steps(10) infinite;
+  overflow: hidden;
+}
+
+@keyframes loadingBg {
+  from{
+    background-position-x: 0;
+  }
+  to{
+    background-position-x: -1200px;
+  }
+}
+
+
+.randomNoItem{
+  flex: 1;
+  height: 10rem;
+  background-color: #fff;
+  background-image: url('/images/icon_que_color.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 1.5rem;
+  border: 1px solid #e7e5e4;
+}
+
+
+.randomItem{
+  position: relative;
+  flex: 1;
+  height: 10rem;
+  text-align: center;
+  background-color: #fff;
+  background-image: url('/images/icon_que_color.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 1.5rem;
+  border: 1px solid #e7e5e4;
+}
+
+.randomItem img{
+  width: 100%;
+  height: 100%;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.randomItem .name{
+  padding-top: 1rem;
+  text-align: left;
+}
+
+.randomItem .hover{
+  display: none;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  bottom: 0px;
+  right: 0px;
+  background-color: rgba(0, 0, 0, 0.7);
+  background-image: url('/images/icon_que.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.randomItem .link:hover .hover{
+  display: block;
+}

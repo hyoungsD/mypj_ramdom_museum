@@ -1,0 +1,21 @@
+
+.errorMsgArea{
+  position: relative;
+  padding: 8rem 0 3rem;
+  text-align: center;
+}
+
+.errorMsgArea .text{
+  color: var(--text-secondary);
+}
+
+.errorMsgArea .text::before{
+  content: '';
+  position: absolute;
+  top: 4rem;
+  left: 50%;
+  margin-left: -1rem;
+  width: 2rem;
+  height: 2rem;
+  background: url('/images/icon_museum.svg');
+}

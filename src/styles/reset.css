@@ -1,0 +1,53 @@
+/* app/styles/reset.css */
+
+/* 1. 모든 요소의 마진, 패딩을 없애고 박스 사이즈 계산법을 통일합니다. */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. html과 body의 높이를 100%로 잡고, 기본 글꼴 설정을 매끄럽게 합니다. */
+html, body {
+  height: 100%;
+  font-size: 16px; /* 기준 폰트 사이즈 */
+  -webkit-font-smoothing: antialiased; /* 맥/아이폰 글씨 선명하게 */
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 3. 리스트 스타일(점, 숫자)을 제거합니다. */
+ol, ul, li {
+  list-style: none;
+}
+
+/* 4. 링크(a 태그)의 밑줄을 지우고 글자 색상이 부모를 따르도록 합니다. */
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* 5. 이미지 및 미디어 요소가 부모 영역을 삐져나가지 않게 막습니다. */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 6. 버튼, 인풋 등 폼 요소들이 브라우저 기본 CSS 대신 부모 폰트를 따르게 합니다. */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* 7. 표(Table)의 테두리가 겹치지 않도록 설정합니다. */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}

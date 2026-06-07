@@ -1,0 +1,60 @@
+
+.detailBox{
+  min-height: 10rem;
+}
+
+
+.detailWrap{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.detailName{
+  margin: 1rem 0 0.5rem;
+  width: 100%;
+  font-size: 1.8rem;
+}
+
+.imgArea{
+  margin-right: 1rem;
+  width: 16rem;
+  max-width: 40%;
+  min-height: 18rem;
+  border-radius: 2px;
+  border: 1px solid #e7e5e4;
+  overflow: hidden;
+}
+
+.imgArea img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.textArea{
+  flex: 1;
+  padding: 1rem 0;
+  text-align: left;
+}
+
+.textArea dl{
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.8rem 0;
+}
+
+.textArea dl dt{
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.textArea dl dd{
+  color: var(--text-secondary)
+}
+
+
+.btnResetArea{
+  padding-top: 1.5rem;
+}
